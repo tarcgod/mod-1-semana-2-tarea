@@ -1,0 +1,5 @@
+saber usar la terminal es fundamental para cualquier desarrollador porque ayuda a trabajar mas rapido.
+la terminal permite moverse por carpetas ordenar archivos usando solo comandos del teclado, esto haorra mucho tiempo
+en comparacion con el uso del raton y las ventanas visuales.
+ademas muchos servidores y herramientas de programacion no tienen interfaz grafica con botones.
+en conclucion tienes un control total sobre los archivos
